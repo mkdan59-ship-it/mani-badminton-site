@@ -35,7 +35,7 @@ Courses are paid by UPI. Each course card has an **Enroll Now** button that open
 | Mental + Tactical | 3,499 |
 | All courses | 3,999 |
 
-International students pay by bank transfer in USD (details revealed under "Paying from outside India?"). Fill in your bank details **once** at the top of `js/main.js` (the `BANK` block: account name, bank, account number, SWIFT, branch, IFSC). The option stays hidden until `accountName` and `swift` are filled in. USD prices: $9.99, $23.99, $23.99, $29.99, $41.99, $47.99 (same order). 
+International students pay by bank transfer in USD (details revealed under "Paying from the USA, Canada or UAE?"). Fill in your bank details **once** at the top of `js/main.js` (the `BANK` block: account name, bank, account number, SWIFT, branch, IFSC). The option stays hidden until `accountName` and `swift` are filled in. USD prices: $9.99, $23.99, $23.99, $29.99, $41.99, $47.99 (same order). 
 
 To change a price or the UPI ID, edit the `upi://pay?...am=` links in `index.html` and regenerate the matching `images/upi-<amount>.png` QR (any UPI QR generator that takes a `upi://pay` link works).
 
