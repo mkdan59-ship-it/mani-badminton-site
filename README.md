@@ -31,7 +31,7 @@ Courses are paid by UPI. Each course card has an **Enroll Now** button that open
 | Mental + Tactical | 3,499 |
 | All courses | 3,999 |
 
-International students (USA, Canada, UAE) choose their country under "Paying from the USA, Canada or UAE?" and email you to request bank details. No bank details are stored on the site; you reply with them and the amount in their currency. Rates for the amount shown are in `js/main.js` (`RATES`). USD prices: $9.99, $23.99, $23.99, $29.99, $41.99, $47.99 (same order). 
+International students (USA, Canada, UAE) choose their country under "Paying from the USA, Canada or UAE?" and message you on Instagram to request bank details. No bank details are stored on the site; you reply with them and the amount in their currency. Rates for the amount shown are in `js/main.js` (`RATES`). USD prices: $9.99, $23.99, $23.99, $29.99, $41.99, $47.99 (same order). 
 
 To change a price or the UPI ID, edit the `upi://pay?...am=` links in `index.html` and regenerate the matching `images/upi-<amount>.png` QR (any UPI QR generator that takes a `upi://pay` link works).
 

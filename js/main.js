@@ -22,12 +22,8 @@
       var usd = parseFloat(box.dataset.usd);
       var local = Math.ceil(usd * rate.perUsd * 2) / 2;
       var text = rate.code + ' ' + local.toFixed(2) + (rate.code === 'USD' ? '' : ' (approx., $' + usd.toFixed(2) + ' USD)');
-      amount.textContent = 'Amount: ' + text;
-      var subject = 'Bank details request: ' + box.dataset.course + ' (' + select.value + ')';
-      var body = 'Hi,\n\nI would like to buy: ' + box.dataset.course + '\nCountry: ' + select.value +
-        '\nAmount: ' + text + '\n\nPlease send me the bank details.\n\nName:\n';
-      mail.setAttribute('href', 'mailto:' + mail.dataset.email + '?subject=' + encodeURIComponent(subject) +
-        '&body=' + encodeURIComponent(body));
+      amount.textContent = 'Amount: ' + text + '. Message me your course name and country.';
+      mail.setAttribute('href', mail.dataset.ig);
       mail.setAttribute('aria-disabled', 'false');
     });
   });
