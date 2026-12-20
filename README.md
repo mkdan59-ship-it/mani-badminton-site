@@ -18,22 +18,11 @@ Open `index.html` and use your editor's **Find & Replace (all)** for each value 
 | Placeholder | Replace with | Notes |
 |---|---|---|
 
-## Payments (UPI)
+## Buying courses
 
-Courses are paid by UPI. Each course card has an **Enroll Now** button that opens a tap-to-pay link, a copyable UPI ID and a QR code with the amount already filled in. The UPI ID is `mkdan59-1@okaxis`.
+This site is the brand page. Every **Enroll Now** button opens the course store at https://min10pro.com/#store, which handles checkout, payment checks and course delivery. This site has no payment code, QR codes, bank details or email address in it. Support is by Instagram DM (@m_k_dan_).
 
-| Course | Price |
-|---|---|
-| Multi Drill | 799 |
-| Mental (Sport Psychology) | 1,999 |
-| Tactical | 1,999 |
-| Drills + Mental or Tactical | 2,499 |
-| Mental + Tactical | 3,499 |
-| All courses | 3,999 |
-
-International students (USA, Canada, UAE) choose their country under "Paying from the USA, Canada or UAE?" and email you to request bank details. No bank details are stored on the site; you reply with them and the amount in their currency. Rates for the amount shown are in `js/main.js` (`RATES`). USD prices: $9.99, $23.99, $23.99, $29.99, $41.99, $47.99 (same order). 
-
-To change a price or the UPI ID, edit the `upi://pay?...am=` links in `index.html` and regenerate the matching `images/upi-<amount>.png` QR (any UPI QR generator that takes a `upi://pay` link works).
+To point the buttons somewhere else, search `index.html` for `min10pro.com/#store` and replace it.
 
 ## Images to add
 
