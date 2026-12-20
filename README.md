@@ -19,6 +19,7 @@ Open `index.html` and use your editor's **Find & Replace (all)** for each value 
 |---|---|---|
 | `YOUTUBE_LINK_HERE` | Your YouTube channel URL | e.g. `https://www.youtube.com/@yourchannel` |
 | `INSTAGRAM_LINK_HERE` | Your Instagram profile URL | e.g. `https://www.instagram.com/yourhandle` |
+| `WHATSAPP_CHANNEL_LINK_HERE` | Your WhatsApp Channel link | e.g. `https://whatsapp.com/channel/XXXXXXXX` (WhatsApp > Updates > your channel > Share > Copy link) |
 | `EMAIL_HERE` | Your email address | Used for the mailto link and the text shown on the page |
 
 ## Payments (UPI)
