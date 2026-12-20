@@ -4,7 +4,7 @@
     accountName: 'ACCOUNT_NAME_HERE',
     bankName: 'Karur Vysya Bank',
     accountNumber: '1240155000231765',
-    swift: 'SWIFT_CODE_HERE',
+    swift: 'KVBLINBB',
     branch: 'Karaikal',
     ifsc: 'KVBL0001240'
   };
