@@ -99,12 +99,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 .badge--progress svg { color: #b38f00; }
 
 /* Cards */
-.cards { display: grid; gap: 18px; grid-template-columns: 1fr; }
+.cards { align-items: start; display: grid; gap: 18px; grid-template-columns: 1fr; }
 .card { background: #F5F5F7; border-radius: var(--radius); padding: 32px 28px; }
 .course { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--grey); }
 .course p { color: var(--muted); }
 .course__foot { margin-top: auto; padding-top: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .price { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+.price__old { font-size: 1rem; font-weight: 500; color: var(--muted); margin-left: 6px; }
 .price--muted { font-size: 1rem; font-weight: 500; color: var(--muted); }
 .tag { display: inline-block; align-self: flex-start; font-size: .75rem; font-weight: 600; padding: 4px 12px; border-radius: 980px; margin-bottom: 16px; }
 .tag--blue { background: rgba(0,122,255,.1); color: var(--blue); }
@@ -112,7 +113,14 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 .feature svg { width: 32px; height: 32px; color: var(--blue); margin-bottom: 16px; }
 .feature p { color: var(--muted); font-size: .95rem; margin: 0; }
 
-/* UPI fallback */
+/* UPI payment */
+.pay { margin-top: 16px; }
+.pay summary { list-style: none; width: 100%; }
+.pay summary::-webkit-details-marker { display: none; }
+.pay[open] summary { background: #0066d6; }
+.bundles__title { margin: 48px 0 18px; }
+.cards--3 .course__foot { padding-top: 8px; }
+
 .upi { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--grey); }
 .upi__title { font-weight: 600; margin-bottom: 12px; color: var(--text); }
 .upi__pay { width: 100%; }
@@ -166,6 +174,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 }
 @media (min-width: 1000px) {
   .cards--4 { grid-template-columns: repeat(4, 1fr); }
+  .cards--3 { grid-template-columns: repeat(3, 1fr); }
   .badges { grid-template-columns: repeat(6, 1fr); gap: 14px; }
   .badge { padding: 24px 12px; }
 }

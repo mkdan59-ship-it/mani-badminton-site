@@ -21,9 +21,21 @@ Open `index.html` and use your editor's **Find & Replace (all)** for each value 
 | `INSTAGRAM_LINK_HERE` | Your Instagram profile URL | e.g. `https://www.instagram.com/yourhandle` |
 | `WHATSAPP_NUMBER_HERE` | Your number, **digits only** with country code | e.g. `919876543210` (no `+`, spaces or dashes). Used in `https://wa.me/...` links |
 | `EMAIL_HERE` | Your email address | Used for the mailto link and the text shown on the page |
-| `COURSE_LINK_HERE` | Purchase link for the Multi Drill course | Your checkout/payment page |
-| `UPI_ID_HERE` | Your UPI ID | e.g. `coachmani@upi`. Used in the tap-to-pay link and the copyable ID under the Multi Drill course (appears twice in `index.html`) |
-| `WAITLIST_LINK_HERE` | Waitlist sign-up link | e.g. a Google Form |
+
+## Payments (UPI)
+
+Courses are paid by UPI. Each course card has an **Enroll Now** button that opens a tap-to-pay link, a copyable UPI ID and a QR code with the amount already filled in. The UPI ID is `mkdan59-1@okaxis`.
+
+| Course | Price |
+|---|---|
+| Multi Drill | 799 |
+| Mental (Sport Psychology) | 1,999 |
+| Tactical | 1,999 |
+| Drills + Mental or Tactical | 2,499 |
+| Mental + Tactical | 3,499 |
+| All courses | 3,999 |
+
+To change a price or the UPI ID, edit the `upi://pay?...am=` links in `index.html` and regenerate the matching `images/upi-<amount>.png` QR (any UPI QR generator that takes a `upi://pay` link works).
 
 ## Images to add
 

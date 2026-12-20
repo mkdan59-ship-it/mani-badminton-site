@@ -23,14 +23,14 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 
   // Copy UPI ID
-  var copyBtn = document.getElementById('copyUpi');
-  copyBtn.addEventListener('click', function () {
-    var id = document.getElementById('upiId').textContent;
-    var done = function () {
-      copyBtn.textContent = 'Copied';
-      setTimeout(function () { copyBtn.textContent = 'Copy'; }, 2000);
-    };
-    if (navigator.clipboard) navigator.clipboard.writeText(id).then(done);
+  document.querySelectorAll('.upi__copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(btn.dataset.upi).then(function () {
+        btn.textContent = 'Copied';
+        setTimeout(function () { btn.textContent = 'Copy'; }, 2000);
+      });
+    });
   });
 
   // Scroll reveal
