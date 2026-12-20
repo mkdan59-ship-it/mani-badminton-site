@@ -118,6 +118,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 .upi__pay { width: 100%; }
 .upi__id { margin: 14px 0 6px; font-size: .95rem; color: var(--text) !important; }
 .upi__copy { margin-left: 8px; font: inherit; font-size: .8rem; font-weight: 600; color: var(--blue); background: rgba(0,122,255,.1); border: 0; border-radius: 980px; padding: 4px 12px; cursor: pointer; }
+.upi__qr { margin: 16px 0; text-align: center; }
+.upi__qr img { width: 180px; height: 180px; margin: 0 auto 8px; border-radius: 12px; border: 1px solid var(--grey); }
+.upi__qr figcaption { font-size: .8rem; color: var(--muted); }
 .upi__note { font-size: .8rem; margin: 0; }
 
 /* Free content */
