@@ -1,6 +1,6 @@
 # M K Dan: Badminton Coaching Website
 
-A fast, minimal, mobile-first single-page website for **M K Dan**, an internationally certified badminton coach (BWF, IUSCA, NCCP, Athlete365, endorsed by BAI). It covers the hero, about, certifications, courses, free content, benefits and contact sections.
+A fast, minimal, mobile-first single-page website for **M K Dan**, an internationally certified badminton coach (BWF, IUSCA, NCCP, Athlete365). It covers the hero, about, certifications, courses, free content, benefits and contact sections.
 
 Plain HTML, CSS and a little JavaScript. No frameworks and no build step, so it runs on GitHub Pages as-is.
 

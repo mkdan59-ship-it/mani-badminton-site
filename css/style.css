@@ -191,7 +191,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 @media (min-width: 1000px) {
   .cards--4 { grid-template-columns: repeat(4, 1fr); }
   .cards--3 { grid-template-columns: repeat(3, 1fr); }
-  .badges { grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .badges { grid-template-columns: repeat(4, 1fr); gap: 14px; }
   .badge { padding: 24px 12px; }
 }
 
