@@ -130,6 +130,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 .upi__qr { margin: 16px 0; text-align: center; }
 .upi__qr img { width: 208px; height: auto; margin: 0 auto 8px; border-radius: 12px; border: 1px solid var(--grey); }
 .upi__qr figcaption { font-size: .8rem; color: var(--muted); }
+.intl { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--grey); }
+.intl__title { font-weight: 600; font-size: .9rem; margin-bottom: 10px; }
+.intl .btn { width: 100%; }
 .upi__paid { width: 100%; margin-top: 14px; }
 .upi__thanks { margin-top: 14px; padding: 16px; background: #F5F5F7; border-radius: 14px; font-size: .9rem; }
 .upi__thanks .btn { width: 100%; }
