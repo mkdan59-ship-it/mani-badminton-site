@@ -136,10 +136,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 .intl__sum::after { content: " +"; }
 .intl[open] .intl__sum::after { content: " \2212"; }
 .intl__body { margin-top: 12px; font-size: .9rem; }
-.intl__note { font-size: .8rem; color: var(--muted); margin-bottom: 10px; }
-.bank { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0 0 12px; padding: 14px; background: #F5F5F7; border-radius: 12px; }
-.bank dt { color: var(--muted); }
-.bank dd { margin: 0; font-weight: 600; word-break: break-word; }
+.intl__label { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 10px; }
+.intl__country { display: block; width: 100%; margin-top: 6px; padding: 12px; font: inherit; font-size: 1rem; color: var(--text); background: #fff; border: 1px solid var(--grey); border-radius: 12px; }
+.intl__amount { font-weight: 600; margin-bottom: 10px; }
+.intl__mail { width: 100%; }
+.intl__mail[aria-disabled="true"] { opacity: .45; pointer-events: none; }
 .upi__paid { width: 100%; margin-top: 14px; }
 .upi__thanks { margin-top: 14px; padding: 16px; background: #F5F5F7; border-radius: 14px; font-size: .9rem; }
 .upi__thanks .btn { width: 100%; }

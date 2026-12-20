@@ -1,20 +1,36 @@
 (function () {
-  // INTERNATIONAL BANK DETAILS: fill these in (shown on every course under "Pay by bank transfer")
-  var BANK = {
-    accountName: 'ACCOUNT_NAME_HERE',
-    bankName: 'Karur Vysya Bank',
-    accountNumber: '1240155000231765',
-    swift: 'KVBLINBB',
-    branch: 'Karaikal',
-    ifsc: 'KVBL0001240'
+  // International payments (USA, Canada, UAE): the student picks a country and emails us to
+  // request bank details. No bank details are stored on the site.
+  // Approximate rates per 1 USD; update now and then (AED is fixed to the dollar).
+  var RATES = {
+    USA: { code: 'USD', perUsd: 1 },
+    Canada: { code: 'CAD', perUsd: 1.44 },
+    UAE: { code: 'AED', perUsd: 3.6725 }
   };
-  document.querySelectorAll('[data-bank]').forEach(function (el) {
-    el.textContent = BANK[el.dataset.bank];
+  document.querySelectorAll('.intl').forEach(function (box) {
+    var select = box.querySelector('.intl__country');
+    var amount = box.querySelector('.intl__amount');
+    var mail = box.querySelector('.intl__mail');
+    select.addEventListener('change', function () {
+      var rate = RATES[select.value];
+      if (!rate) {
+        amount.textContent = '';
+        mail.setAttribute('aria-disabled', 'true');
+        mail.setAttribute('href', '#');
+        return;
+      }
+      var usd = parseFloat(box.dataset.usd);
+      var local = Math.ceil(usd * rate.perUsd * 2) / 2;
+      var text = rate.code + ' ' + local.toFixed(2) + (rate.code === 'USD' ? '' : ' (approx., $' + usd.toFixed(2) + ' USD)');
+      amount.textContent = 'Amount: ' + text;
+      var subject = 'Bank details request: ' + box.dataset.course + ' (' + select.value + ')';
+      var body = 'Hi,\n\nI would like to buy: ' + box.dataset.course + '\nCountry: ' + select.value +
+        '\nAmount: ' + text + '\n\nPlease send me the bank details.\n\nName:\n';
+      mail.setAttribute('href', 'mailto:' + mail.dataset.email + '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body));
+      mail.setAttribute('aria-disabled', 'false');
+    });
   });
-  // Keep the bank-transfer option hidden until the name and SWIFT code are filled in
-  if (/_HERE/.test(BANK.accountName + BANK.swift)) {
-    document.querySelectorAll('.intl').forEach(function (el) { el.hidden = true; });
-  }
 
   // Mobile menu
   var toggle = document.getElementById('navToggle');
