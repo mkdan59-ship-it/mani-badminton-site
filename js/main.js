@@ -2,16 +2,17 @@
   // INTERNATIONAL BANK DETAILS: fill these in (shown on every course under "Pay by bank transfer")
   var BANK = {
     accountName: 'ACCOUNT_NAME_HERE',
-    bankName: 'BANK_NAME_HERE',
-    accountNumber: 'ACCOUNT_NUMBER_HERE',
+    bankName: 'Karur Vysya Bank',
+    accountNumber: '1240155000231765',
     swift: 'SWIFT_CODE_HERE',
-    bankAddress: 'BANK_ADDRESS_HERE'
+    branch: 'Karaikal',
+    ifsc: 'KVBL0001240'
   };
   document.querySelectorAll('[data-bank]').forEach(function (el) {
     el.textContent = BANK[el.dataset.bank];
   });
-  // Hide the bank-transfer option until real details are filled in
-  if (/_HERE/.test(BANK.accountNumber)) {
+  // Keep the bank-transfer option hidden until the name and SWIFT code are filled in
+  if (/_HERE/.test(BANK.accountName + BANK.swift)) {
     document.querySelectorAll('.intl').forEach(function (el) { el.hidden = true; });
   }
 
