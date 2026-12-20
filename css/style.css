@@ -207,3 +207,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
   .btn-row .btn { width: 100%; }
   .course__foot .btn { width: 100%; }
 }
+
+.more__title{margin:40px 0 12px;font-size:1.05rem;text-align:center}
+.more{list-style:none;margin:0 auto;padding:0;max-width:760px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.more li{background:#fff;border-radius:999px;padding:8px 14px;font-size:.88rem;color:#1C1C1E}
