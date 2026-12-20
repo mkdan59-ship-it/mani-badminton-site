@@ -42,6 +42,7 @@ To change a price or the UPI ID, edit the `upi://pay?...am=` links in `index.htm
 ## Images to add
 
 - **`images/coach.jpg`**: your photo (portrait, around 800x1000 px). Until it exists, a "Your photo here" placeholder shows. Keep the filename exactly `coach.jpg`.
+- **`images/iusca.png`**: your IUSCA logo or certificate image (square or wide PNG, about 200 px tall). It replaces the icon in the IUSCA badge once the file exists.
 - **`images/og-image.jpg`**: the preview picture shown when the link is shared on WhatsApp/Instagram (1200x630 px). After publishing, change the two `og:image` / `twitter:image` lines in `index.html` to the full URL, for example `https://YOUR-USERNAME.github.io/mani-badminton-site/images/og-image.jpg`. Social apps need the full address.
 - Also set `<meta property="og:url">` if you use a custom domain (optional).
 
