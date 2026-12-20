@@ -1,4 +1,19 @@
 (function () {
+  // The address is assembled here so it is not written out in the page HTML.
+  var MAIL = ['mkdanbdmntn1', 'gmail.com'].join('@');
+  function mailto(subject, body) {
+    return 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  }
+  document.querySelectorAll('.pay-mail').forEach(function (a) {
+    var card = a.closest('.card');
+    var name = card ? card.querySelector('h3').textContent : 'Course';
+    a.href = mailto('Payment for ' + name,
+      'Hi M K Dan,\n\nI have paid. Payment screenshot attached.\n\nName:\nCourse: ' + name + '\n');
+  });
+  document.querySelectorAll('.footer-mail').forEach(function (a) {
+    a.href = mailto('Hello from your website', 'Hi M K Dan,\n\n');
+  });
+
   // International payments (USA, Canada, UAE): the student picks a country and emails us to
   // request bank details. No bank details are stored on the site.
   // Approximate rates per 1 USD; update now and then (AED is fixed to the dollar).
@@ -22,8 +37,10 @@
       var usd = parseFloat(box.dataset.usd);
       var local = Math.ceil(usd * rate.perUsd * 2) / 2;
       var text = rate.code + ' ' + local.toFixed(2) + (rate.code === 'USD' ? '' : ' (approx., $' + usd.toFixed(2) + ' USD)');
-      amount.textContent = 'Amount: ' + text + '. Message me your course name and country.';
-      mail.setAttribute('href', mail.dataset.ig);
+      amount.textContent = 'Amount: ' + text;
+      mail.setAttribute('href', mailto('Bank details request: ' + box.dataset.course + ' (' + select.value + ')',
+        'Hi,\n\nI would like to buy: ' + box.dataset.course + '\nCountry: ' + select.value +
+        '\nAmount: ' + text + '\n\nPlease send me the bank details.\n\nName:\n'));
       mail.setAttribute('aria-disabled', 'false');
     });
   });
