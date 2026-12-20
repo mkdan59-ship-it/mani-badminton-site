@@ -33,6 +33,14 @@
     });
   });
 
+  // Payment confirmation message
+  document.querySelectorAll('.upi__paid').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      btn.nextElementSibling.hidden = false;
+      btn.hidden = true;
+    });
+  });
+
   // Scroll reveal
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

@@ -19,7 +19,6 @@ Open `index.html` and use your editor's **Find & Replace (all)** for each value 
 |---|---|---|
 | `YOUTUBE_LINK_HERE` | Your YouTube channel URL | e.g. `https://www.youtube.com/@yourchannel` |
 | `INSTAGRAM_LINK_HERE` | Your Instagram profile URL | e.g. `https://www.instagram.com/yourhandle` |
-| `WHATSAPP_NUMBER_HERE` | Your number, **digits only** with country code | e.g. `919876543210` (no `+`, spaces or dashes). Used in `https://wa.me/...` links |
 | `EMAIL_HERE` | Your email address | Used for the mailto link and the text shown on the page |
 
 ## Payments (UPI)
