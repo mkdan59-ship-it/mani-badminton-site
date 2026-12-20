@@ -22,6 +22,7 @@ Open `index.html` and use your editor's **Find & Replace (all)** for each value 
 | `WHATSAPP_NUMBER_HERE` | Your number, **digits only** with country code | e.g. `919876543210` (no `+`, spaces or dashes). Used in `https://wa.me/...` links |
 | `EMAIL_HERE` | Your email address | Used for the mailto link and the text shown on the page |
 | `COURSE_LINK_HERE` | Purchase link for the Multi Drill course | Your checkout/payment page |
+| `UPI_ID_HERE` | Your UPI ID | e.g. `coachmani@upi`. Used in the tap-to-pay link and the copyable ID under the Multi Drill course (appears twice in `index.html`) |
 | `WAITLIST_LINK_HERE` | Waitlist sign-up link | e.g. a Google Form |
 
 ## Images to add

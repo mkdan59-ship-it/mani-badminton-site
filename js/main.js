@@ -22,6 +22,17 @@
   // Footer year
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  // Copy UPI ID
+  var copyBtn = document.getElementById('copyUpi');
+  copyBtn.addEventListener('click', function () {
+    var id = document.getElementById('upiId').textContent;
+    var done = function () {
+      copyBtn.textContent = 'Copied';
+      setTimeout(function () { copyBtn.textContent = 'Copy'; }, 2000);
+    };
+    if (navigator.clipboard) navigator.clipboard.writeText(id).then(done);
+  });
+
   // Scroll reveal
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
