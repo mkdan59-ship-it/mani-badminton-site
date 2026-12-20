@@ -1,4 +1,20 @@
 (function () {
+  // INTERNATIONAL BANK DETAILS: fill these in (shown on every course under "Pay by bank transfer")
+  var BANK = {
+    accountName: 'ACCOUNT_NAME_HERE',
+    bankName: 'BANK_NAME_HERE',
+    accountNumber: 'ACCOUNT_NUMBER_HERE',
+    swift: 'SWIFT_CODE_HERE',
+    bankAddress: 'BANK_ADDRESS_HERE'
+  };
+  document.querySelectorAll('[data-bank]').forEach(function (el) {
+    el.textContent = BANK[el.dataset.bank];
+  });
+  // Hide the bank-transfer option until real details are filled in
+  if (/_HERE/.test(BANK.accountNumber)) {
+    document.querySelectorAll('.intl').forEach(function (el) { el.hidden = true; });
+  }
+
   // Mobile menu
   var toggle = document.getElementById('navToggle');
   var links = document.getElementById('navLinks');

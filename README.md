@@ -20,7 +20,6 @@ Open `index.html` and use your editor's **Find & Replace (all)** for each value 
 | `YOUTUBE_LINK_HERE` | Your YouTube channel URL | e.g. `https://www.youtube.com/@yourchannel` |
 | `INSTAGRAM_LINK_HERE` | Your Instagram profile URL | e.g. `https://www.instagram.com/yourhandle` |
 | `WHATSAPP_CHANNEL_LINK_HERE` | Your WhatsApp Channel link | e.g. `https://whatsapp.com/channel/XXXXXXXX` (WhatsApp > Updates > your channel > Share > Copy link) |
-| `PAYPAL_USERNAME_HERE` | Your PayPal.me username only | e.g. `coachmani` (from `paypal.me/coachmani`). Used in the six PayPal buttons; USD prices are in each button's link |
 | `EMAIL_HERE` | Your email address | Used for the mailto link and the text shown on the page |
 
 ## Payments (UPI)
@@ -36,7 +35,7 @@ Courses are paid by UPI. Each course card has an **Enroll Now** button that open
 | Mental + Tactical | 3,499 |
 | All courses | 3,999 |
 
-International students pay by PayPal in USD: $9.99, $23.99, $23.99, $29.99, $41.99, $47.99 (same order). These cover PayPal's fees (about 8.5% after currency conversion at today's rate).
+International students pay by bank transfer in USD (details revealed under "Paying from outside India?"). Fill in your bank details **once** at the top of `js/main.js` (the `BANK` block: account name, bank, account number, SWIFT, address). USD prices: $9.99, $23.99, $23.99, $29.99, $41.99, $47.99 (same order). 
 
 To change a price or the UPI ID, edit the `upi://pay?...am=` links in `index.html` and regenerate the matching `images/upi-<amount>.png` QR (any UPI QR generator that takes a `upi://pay` link works).
 
