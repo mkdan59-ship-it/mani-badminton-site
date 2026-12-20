@@ -17,7 +17,6 @@ Open `index.html` and use your editor's **Find & Replace (all)** for each value 
 
 | Placeholder | Replace with | Notes |
 |---|---|---|
-| `EMAIL_HERE` | Your email address | Used for the mailto link and the text shown on the page |
 
 ## Payments (UPI)
 
